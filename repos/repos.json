@@ -27,7 +27,7 @@
       "ARCH": "arm",
       "CC": "clang",
       "externalCommand": {
-        "CLANG_TRIPLE": "arm-linux-gnueabi-",
+        "CLANG_TRIPLE": "arm-linux-androideabi-",
         "CROSS_COMPILE": "arm-linux-androideabi-",
         "CROSS_COMPILE_ARM32": "arm-linux-androideabi-",
         "AR": "llvm-ar",
@@ -35,9 +35,7 @@
         "OBJCOPY": "llvm-objcopy",
         "OBJDUMP": "llvm-objdump",
         "STRIP": "llvm-strip",
-        "LD": "ld.lld",
-        "LLVM": "1",
-        "LLVM_IAS": "1"
+        "LD": "ld.lld"
       }
     },
     "AnyKernel3": {
